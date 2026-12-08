@@ -8,7 +8,7 @@
   "executable": "LaoyuNetTools.exe",
   "category": "开发工具",
   "summary": "检查网络、按故障修复，并按所选间隔保活。",
-  "siteUrl": "https://help.wshoto.com/resource/70c3ed19ddbc4a9fa158d585895e683d/f4d7c86e.html",
+  "siteUrl": "https://111.231.25.152:8443/laoyu/nettools/",
   "iconPath": "ui/assets/icon.png",
   "videoIds": [],
   "package": {
